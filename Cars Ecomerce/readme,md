@@ -1,0 +1,20 @@
+#cars ecommerce:
+
+Benvenuto nel progetto E-Commerce Car Store!
+Si tratta di un sito web sviluppato come progetto finale, con l’obiettivo di simulare un piccolo negozio online,
+dedicato al noleggio e vendita di auto sportive, SUV e supercar.
+
+Funzionalità principali:
+- Homepage con presentazione e slider immagini
+- Sezione prodotti divisi per categoria (Supercars, SUVs, Sportcars)
+- Pagina contatti con form di invio (nome, email, messaggio)
+- Login simulato con validazione dei campi e accesso a una pagina profilo
+- Design responsivo (adattabile a desktop, tablet e mobile)
+- Stile personalizzato con CSS, Flexbox e media query
+
+per eseguirlo, utilizzare il sito come un normale ecommerce, poi al login inserire:
+Email: test@example.com
+password: 1234
+
+Grazie.
+Nicolò
